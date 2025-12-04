@@ -1,0 +1,57 @@
+<?php
+
+namespace Flyokai\User\Console\Input\UserUpdate;
+
+use Flyokai\Generic\State;
+use Flyokai\Generic\Tuner;
+use Flyokai\SymfonyConsole\Input\InputOptionException;
+use Flyokai\SymfonyConsole\Input\InputState;
+use Flyokai\User\Console\InputDefinition\UserUpdate\BaseTuner as MyInputDefinition;
+use Symfony\Component\Console\Input\InputInterface;
+
+/**
+ * @implements Tuner<InputInterface>
+ */
+class BaseTuner
+{
+    /**
+     * @param InputState $state
+     * @return InputState
+     */
+    public function tune(State $state): InputState
+    {
+        $state = $this->tuneOptions($state);
+        $state = $this->tuneArguments($state);
+
+        return $state;
+    }
+
+    /**
+     * @param InputState $state
+     * @return InputState
+     *
+     * @throws InputOptionException
+     */
+    protected function tuneOptions(State $state): InputState
+    {
+        $inputRequired = [
+            MyInputDefinition::ROLE,
+            MyInputDefinition::PASS,
+        ];
+        $state->getRequiredOptionHandler()->handleOptions($inputRequired);
+        return $state;
+    }
+
+    /**
+     * @param InputState $state
+     * @return InputState
+     */
+    protected function tuneArguments(State $state): InputState
+    {
+        $requiredArguments = [
+            MyInputDefinition::IDENTITY,
+        ];
+        $state->getRequiredArgumentHandler()->handleArguments($requiredArguments);
+        return $state;
+    }
+}

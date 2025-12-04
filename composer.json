@@ -1,0 +1,19 @@
+{
+    "name": "flyokai/user",
+    "description": "Flyokai application user management",
+    "require": {
+        "flyokai/application": "dev-dev@dev"
+    },
+    "minimum-stability": "dev",
+    "license": [
+        "Proprietary"
+    ],
+    "autoload": {
+        "files": [
+            "bootstrap.php"
+        ],
+        "psr-4": {
+            "Flyokai\\User\\": ""
+        }
+    }
+}
