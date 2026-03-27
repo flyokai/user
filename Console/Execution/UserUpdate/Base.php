@@ -64,7 +64,7 @@ class Base implements Execution
         $input = $context->input;
         $identity = $input->getArgument(MyInputDefinition::IDENTITY);
         $user = $this->repository->get($identity);
-        $user = $user->toFragile();
+        $user = $user->toDraft();
         $successMessage = sprintf('User "%s" updated successfully', $identity);
         $options = [
             'role_name' => MyInputDefinition::ROLE,

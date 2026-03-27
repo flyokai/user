@@ -71,14 +71,14 @@ class UserTables extends AbstractStep
             ->addConstraint(new Constraint\PrimaryKey('user_id'))
             ->addConstraint(new Constraint\UniqueKey(
                 'email',
-                'FTSU_USER__EMAIL'
+                'FLYOK_USER__EMAIL'
             ))
             ->addConstraint(new Constraint\UniqueKey(
                 'username',
-                'FTSU_USER__USERNAME'
+                'FLYOK_USER__USERNAME'
             ))
             ->addConstraint(new Constraint\ForeignKey(
-                'FTSU_USER_ROLE_ID__FTSU_ACL_ROLE_ID',
+                'FLYOK_USER_ROLE_ID__FLYOK_ACL_ROLE_ID',
                 'role_id',
                 CoreTableName::ACL_ROLE->value,
                 'role_id',

@@ -10,7 +10,7 @@ class UserSolid implements HasIdDto, HasAltId, Solid
 {
     use UserTrait;
     use \Flyokai\DataMate\Helper\Solid;
-    private string $fragileClassName = User::class;
+    private string $draftClassName = User::class;
     public function __construct(
         public readonly string  $username,
         public readonly string  $email,

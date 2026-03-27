@@ -2,14 +2,14 @@
 
 namespace Flyokai\User\Dto;
 
-use Flyokai\DataMate\Fragile;
+use Flyokai\DataMate\Draft;
 use Flyokai\DataMate\HasAltId;
 use Flyokai\DataMate\HasIdDto;
 
-class User implements HasIdDto, HasAltId, Fragile
+class User implements HasIdDto, HasAltId, Draft
 {
     use UserTrait;
-    use \Flyokai\DataMate\Helper\Fragile;
+    use \Flyokai\DataMate\Helper\Draft;
     private string $solidClassName = UserSolid::class;
     public function __construct(
         public readonly string  $username,
