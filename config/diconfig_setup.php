@@ -6,8 +6,6 @@
 use Flyokai\Application\Setup\StepContainer;
 use Amp\Injector\Composition\CompositionOrdered;
 use function Amp\Injector\{arguments, compositionFactory, definitions, names, object, singleton, value, compositionItem};
-use Flyokai\User\Setup\Install\Db\UserTables as InstallDbUserTables;
-
 $currentPackage = $rootBootstrap->currentPackage();
 
 $diConfig = $rootBootstrap->getDiConfig();
@@ -24,11 +22,6 @@ return [
     ],
 
     'arguments' => [
-        "install:db:$currentPackage" => [
-            'steps' => [
-                'userTables' => compositionItem(object(InstallDbUserTables::class)),
-            ]
-        ],
         /*"upgrade:db:$currentPackage" => [
             'steps' => [
             ]
