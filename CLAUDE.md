@@ -1,5 +1,7 @@
 # flyokai/user
 
+> User docs → [`README.md`](README.md) · Agent quick-ref → [`CLAUDE.md`](CLAUDE.md) · Agent deep dive → [`AGENTS.md`](AGENTS.md)
+
 User authentication and management: User/UserSolid DTOs, repository with caching, management with password hashing.
 
 See [AGENTS.md](AGENTS.md) for detailed module knowledge.
