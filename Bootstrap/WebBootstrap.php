@@ -6,7 +6,6 @@ use Amp\Injector\Application as AmpApplication;
 use Flyokai\Application\Bootstrap\Bootstrap as RootBootstrap;
 use Flyokai\Application\Bootstrap\ModuleBootstrap;
 use Flyokai\Application\Bootstrap\Type\Web as TypeWeb;
-use Flyokai\Application\Http\RouterBuilder;
 
 class WebBootstrap implements ModuleBootstrap, TypeWeb
 {
@@ -17,15 +16,5 @@ class WebBootstrap implements ModuleBootstrap, TypeWeb
 
     public function bootstrap(AmpApplication $application): void
     {
-        $container = $application->getContainer();
-        $routes = [
-        ];
-
-        /** @var RouterBuilder $routerBuilder */
-        $routerBuilder = $container->get('httpRouterBuilder:default');
-
-        foreach ($routes as $route) {
-            $routerBuilder->addRoute(...$route);
-        }
     }
 }
