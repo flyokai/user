@@ -2,7 +2,7 @@
     "name": "flyokai/user",
     "description": "Flyokai application user management",
     "require": {
-        "flyokai/application": "dev-dev@dev"
+        "flyokai/application": "<1"
     },
     "minimum-stability": "dev",
     "license": [
