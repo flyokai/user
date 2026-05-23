@@ -2,7 +2,10 @@
 
 namespace Flyokai\User\User;
 
+use Amp\Injector\Meta\ParameterAttribute\ServiceParameter;
+use CuyZ\Valinor\MapperBuilder;
 use Flyokai\Application\Base\AbstractRepository;
+use Flyokai\Application\DB\InfraConnectionPool;
 use Flyokai\DataMate\HasIdDto;
 use Flyokai\User\Dto\User;
 use Flyokai\User\Dto\UserSolid;
@@ -10,6 +13,13 @@ use Flyokai\User\Setup\TableName;
 
 class UserRepositoryImpl extends AbstractRepository implements UserRepository
 {
+    public function __construct(
+        #[ServiceParameter] InfraConnectionPool $connectionPool,
+        MapperBuilder $mapperBuilder = new MapperBuilder
+    ) {
+        parent::__construct($connectionPool, $mapperBuilder);
+    }
+
     public function tableName(): string
     {
         return TableName::USER->value;
