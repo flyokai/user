@@ -3,7 +3,7 @@
 /** @var \Flyokai\Application\Bootstrap\RootBootstrap $rootBootstrap */
 /** @var \Flyokai\Application\Bootstrap\ModuleBootstrap $moduleBootstrap */
 
-use Flyokai\Application\Setup\StepContainer;
+use Flyokai\ApplicationCore\Setup\StepContainer;
 use Amp\Injector\Composition\CompositionOrdered;
 use function Amp\Injector\{arguments, compositionFactory, definitions, names, object, singleton, value, compositionItem};
 $currentPackage = $rootBootstrap->currentPackage();

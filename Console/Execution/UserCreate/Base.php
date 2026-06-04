@@ -7,7 +7,7 @@ use Amp\Injector\Meta\ParameterAttribute\ServiceParameter;
 use CuyZ\Valinor\Mapper\MappingError;
 use Flyokai\Application\Application\AbortException;
 use Flyokai\Application\Console\Execution\SymfonyContext;
-use Flyokai\Application\Exception\EntityNotFoundException;
+use Flyokai\ApplicationCore\Exception\EntityNotFoundException;
 use Flyokai\Generic\Execution;
 use Flyokai\SymfonyConsole\Input\Helper\SelectionValidator;
 use Flyokai\SymfonyConsole\Input\QuestionFactory;

@@ -2,7 +2,11 @@
     "name": "flyokai/user",
     "description": "Flyokai application user management",
     "require": {
-        "flyokai/application": "dev-dev@dev"
+        "flyokai/application": "self.version",
+        "flyokai/data-mate": "self.version",
+        "flyokai/symfony-console": "self.version",
+        "flyokai/generic": "self.version",
+        "flyokai/application-core": "self.version"
     },
     "minimum-stability": "dev",
     "license": [

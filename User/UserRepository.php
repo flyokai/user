@@ -2,7 +2,7 @@
 
 namespace Flyokai\User\User;
 
-use Flyokai\Application\Exception\EntityNotFoundException;
+use Flyokai\ApplicationCore\Exception\EntityNotFoundException;
 use Flyokai\DataMate\HasIdDto;
 use Flyokai\User\Dto\User;
 use Flyokai\User\Dto\UserSolid;
